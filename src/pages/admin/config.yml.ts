@@ -6,7 +6,8 @@ const config = `backend:
   name: github
   repo: tanyaxing/blog
   branch: master
-  base_url: https://www.tanyaxing.com/api
+  base_url: https://cms-auth.tanyaxing.com
+  auth_methods: [oauth, token]
 
 publish_mode: editorial_workflow
 
