@@ -4,7 +4,7 @@ export const prerender = true;
 
 const config = `backend:
   name: github
-  repo: JOMYYYYYY/blog
+  repo: tanyaxing/blog
   branch: master
   base_url: https://www.tanyaxing.com/api
 
