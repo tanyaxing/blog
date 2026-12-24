@@ -20,11 +20,12 @@ const { title, description } = Astro.props;
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <nav class="container" style="display:flex;justify-content:space-between;align-items:center;padding:1rem 20px;">
+    <nav class="container" style="display:flex;flex-wrap:wrap;gap:0.5rem 1rem;justify-content:space-between;align-items:center;padding:1rem 20px;">
       <a href="/" style="text-decoration:none;font-weight:700;color:var(--accent);font-size:1.2rem;">Yaxing Tan</a>
-      <div style="display:flex;gap:1rem;align-items:center;">
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem 1rem;align-items:center;">
         <a href="/" class="nav-link" data-i18n="nav.home">Home</a>
         <a href="/blog" class="nav-link" data-i18n="nav.blog">Blog</a>
+        <a href="https://photos.tanyaxing.com/" class="nav-link" data-i18n="nav.photography">摄影</a>
         <a href="/search" class="nav-link" data-i18n="nav.search">搜索</a>
         <button data-i18n="lang.switch" style="background:none;border:1px solid var(--border);border-radius:6px;padding:4px 10px;cursor:pointer;color:var(--text);font-size:0.85rem;">EN</button>
         <button id="theme-toggle" style="background:none;border:1px solid var(--border);border-radius:6px;padding:4px 10px;cursor:pointer;color:var(--text);font-size:1rem;" aria-label="Toggle theme">🌓</button>

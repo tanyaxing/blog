@@ -2,6 +2,7 @@ const translations = {
   zh: {
     "nav.home": "首页",
     "nav.blog": "博客",
+    "nav.photography": "摄影",
     "nav.search": "搜索",
     "lang.switch": "EN",
     "home.more": "所有文章 →",
@@ -28,6 +29,7 @@ const translations = {
   en: {
     "nav.home": "Home",
     "nav.blog": "Blog",
+    "nav.photography": "Photography",
     "nav.search": "Search",
     "lang.switch": "中文",
     "home.more": "All Posts →",
